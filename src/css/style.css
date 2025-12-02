@@ -1,0 +1,149 @@
+body {
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #e9f2ff;
+}
+
+h1 {
+  font-size: 60px;
+  font-weight: bold;
+  background: -webkit-linear-gradient(#eeeeee, #7eb5ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  margin: 20px;
+}
+h2 {
+  font-size: xx-large;
+  margin-bottom: -12px;
+}
+
+#stats {
+  display: flex;
+  gap: 35%;
+  align-items: center;
+  font-weight: bold;
+  font-size: large;
+  color: #004099;
+  margin-left: 30%;
+}
+
+#default {
+  font-size: 17px;
+}
+
+p {
+  font-size: larger;
+  color: #818b94;
+}
+
+#size-option button {
+  width: 150px;
+  height: 50px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  background-color: #c4dbfa;
+  color: #3a3a3c;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-size: 16px;
+}
+
+#size-option button:hover {
+  background-color: #7eb5ff;
+  border: none;
+  transform: translateY(-2px);
+}
+
+#game-board {
+  display: grid;
+  grid-gap: 10px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 20px;
+  font-size: 16px;
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #6a737c;
+}
+
+#win {
+  font-family: "Courier New", Courier, monospace;
+  margin-top: 20px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.card {
+  width: 100px;
+  height: 100px;
+  background-color: #7eb5ff;
+  color: white;
+  font-size: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 8px;
+}
+.card:hover {
+  background-color: #004099;
+}
+.card.flipped {
+  background-color: #f8f8f7;
+  color: #2c3e50;
+}
+
+.card.matched {
+  pointer-events: none;
+  opacity: 0.6;
+  background-color: #a7e4ff;
+  cursor: default;
+}
+
+.victory-message {
+  white-space: pre-line;
+  background: #809ab4;
+  color: #fff;
+  padding: 20px 30px;
+  margin: 20px auto;
+  width: fit-content;
+  font-size: 1.3rem;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.victory-button {
+  display: block;
+  margin: 15px auto;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  background-color: #7eb5ff;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.victory-button:hover {
+  background-color: #004099;
+}

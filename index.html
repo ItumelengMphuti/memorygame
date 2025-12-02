@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/css/style.css" />
+
+    <title>Memory Game</title>
+  </head>
+  <body>
+    <h1>Memory Game</h1>
+    <p>How good is your memory? Find all the matching pairs!</p>
+    <section id="grid-configuration">
+      <h2>Choose a grid size</h2>
+      <p id="default">Default grid size is 4 X 4</p>
+      <div id="size-option">
+        <button
+          class="size-btn"
+          data-rows="2"
+          data-cols="2"
+          title="Changing grid will restart the game"
+        >
+          2x2
+        </button>
+        <button
+          class="size-btn"
+          data-rows="2"
+          data-cols="3"
+          title="Changing grid will restart the game"
+        >
+          3x2
+        </button>
+        <button
+          class="size-btn"
+          data-rows="3"
+          data-cols="4"
+          title="Changing grid will restart the game"
+        >
+          4x3
+        </button>
+      </div>
+    </section>
+    <div id="stats">
+      <div id="timer">⌛ 0m 0s</div>
+      <div id="flipped-counter">🚀 Moves: 0</div>
+    </div>
+    <div id="game-board"></div>
+
+    <script src="dist/bundle.js"></script>
+  </body>
+</html>
